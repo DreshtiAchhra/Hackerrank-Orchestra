@@ -1,4 +1,4 @@
-# HackerRank Orchestrate
+HackerRank Orchestrate
 
 Starter repository for the **HackerRank Orchestrate** 24-hour hackathon (May 1–2, 2026).
 
@@ -8,7 +8,7 @@ Read [`problem_statement.md`](./problem_statement.md) for the full task spec, in
 
 ---
 
-## Contents
+Contents
 
 1. [Repository layout](#repository-layout)
 2. [What you need to build](#what-you-need-to-build)
@@ -21,7 +21,7 @@ Read [`problem_statement.md`](./problem_statement.md) for the full task spec, in
 
 ---
 
-## Repository layout
+Repository layout
 
 ```
 .
